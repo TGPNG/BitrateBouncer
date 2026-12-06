@@ -1,0 +1,15 @@
+# SwiftPM & Xcode build artifacts
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+DerivedData/
+
+# Packaged macOS app bundle (built locally via scripts/bundle-app.sh)
+Bitrate Bouncer.app/
+
+# macOS & temporary files
+.DS_Store
+sample_spectrograms/
+*.csv
