@@ -6,8 +6,10 @@
 *.xcuserstate
 DerivedData/
 
-# Packaged macOS app bundle (built locally via scripts/bundle-app.sh)
+# Packaged macOS app bundle & installers (built locally via scripts/)
 Bitrate Bouncer.app/
+*.dmg
+*.zip
 
 # macOS & temporary files
 .DS_Store

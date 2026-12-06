@@ -62,7 +62,18 @@ Batch-scan your music library to catch fake lossless files (e.g., 128 kbps MP3 o
 
 ---
 
-## Build & Run
+## Download (Prebuilt macOS App)
+
+Download the latest `.dmg` from **[GitHub Releases](https://github.com/TGPNG/BitrateBouncer/releases)**, open it, and drag **Bitrate Bouncer.app** into **Applications**.
+
+> **First launch (macOS Gatekeeper):** Because this app is unsigned/notarized, macOS will quarantine downloaded builds. Run once in Terminal after copying to Applications:
+> ```bash
+> xattr -cr "/Applications/Bitrate Bouncer.app"
+> ```
+
+---
+
+## Build & Run from Source
 
 ### Desktop App (`Bitrate Bouncer.app`)
 ```bash
